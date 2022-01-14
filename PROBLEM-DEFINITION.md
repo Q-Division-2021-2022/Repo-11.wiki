@@ -29,7 +29,7 @@ We should built **Automatic filling and sealing machine**. Which should be as **
 We should built **Automatic filling and sealing machine**. Which should be as **compact** as possible. It should be** light weighted and portable**. As well as** user friendly and power efficient**. It should be **operatable on both current and battery**. It should **notify after the completion** of the process. The **data should be stored **in the database. Should be able to stop the device at any time. And should be a** single click process**. And filling and sealing **should be done one at a time**.
 
 ## CONSTRAINT
-1.budget is Rs 4000
+1. budget is Rs 4000
 2. Capacity should be 10 units 
 3. Only one machine is needed
 
