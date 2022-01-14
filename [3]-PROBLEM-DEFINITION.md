@@ -14,7 +14,7 @@
 8. It should be operatable on both current and battery
 
 # PROBLEM DEFINITION VER 1.1
-We should built **Automatic filling and sealing machine**. Which should be as **compact**as possible. It should be **light weighted and portable**. As well as **user friendly and power efficient**. It should be **operatable on both current and battery**.
+We should built **Automatic filling and sealing machine**. Which should be as **compact** as possible. It should be **light weighted and portable**. As well as **user friendly and power efficient**. It should be **operatable on both current and battery**.
 
 
 
