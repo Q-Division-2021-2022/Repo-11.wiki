@@ -25,5 +25,6 @@ We should built automatic filling and sealing machine. Which should be as compac
 2. The data should be stored in the database
 3. Only one object should filled or sealed at a time 
 4. The user should be able stop the device at any time 
+5. Entire process should be done in single click
 
 ## PROBLEM DEFINITION VER 1.2
