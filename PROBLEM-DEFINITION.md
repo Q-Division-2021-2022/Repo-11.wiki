@@ -26,3 +26,15 @@
 4. It should be aesthetically good looking
 
 ## PROBLEM DEFINITION VER 1.1
+Design a automatic bead filling machine which is **user friendly and portable**. which can be used for **domestic purpose** and it should be **aesthetically good looking**.
+
+### CONSTRAINTS
+1. The container should hold at least hold 20-30 beads
+2. The budget is Rs 3000
+3. The size should be 1.5 Cubic feet
+4. The machine should differentiate three colors
+5. Deadline is 3 months
+
+## PROBLEM DEFINITION VER 1.2
+Design a automatic bead filling machine which is **user friendly and portable**. which can be used for **domestic purpose** and it should be **aesthetically good looking**. The container should hold atleast **20-30 beads** and the preferable size of the machine is **1.5 cubic feet** 
+and the machine should be able to **differentiate between three colors** and the cost should not raise above **Rs 3000** and the deadline is **3 months**.
