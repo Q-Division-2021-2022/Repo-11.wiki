@@ -36,7 +36,7 @@ Design a automatic bead filling machine which is **user friendly and portable**.
 5. Deadline is 3 months
 
 ## PROBLEM DEFINITION VER 1.2
-Design a automatic bead filling machine which is **user friendly and portable**. which can be used for **domestic purpose** and it should be **aesthetically good looking**. The container should hold atleast **20-30 beads** and the preferable size of the machine is **1.5 cubic feet** 
+Design a automatic bead filling machine which is **user friendly and portable**. which can be used for **domestic purpose** and it should be **aesthetically good looking**. The container should hold atleast **20-30 beads** and the preferable size of the machine according to the client is **1.5 cubic feet** 
 and the machine should be able to **differentiate between three colors**  and the cost should not raise above **Rs 3000** and the deadline is **3 months**.
 
 ### FUNCTIONS
@@ -46,5 +46,5 @@ and the machine should be able to **differentiate between three colors**  and th
 4. Show whether the machine is on or off 
 
 ## PROBLEM DEFINITION VER 1.3
-Design a automatic bead filling machine which is **user friendly and portable**. which can be used for **domestic purpose** and it should be **aesthetically good looking**. The container should hold atleast **20-30 beads** and the preferable size of the machine is **1.5 cubic feet** 
+Design a automatic bead filling machine which is **user friendly and portable**. which can be used for **domestic purpose** and it should be **aesthetically good looking**. The container should hold atleast **20-30 beads** and the preferable size of the machine according to the client is **1.5 cubic feet** 
 and the machine should be able to **differentiate between three colors**  and the cost should not raise above **Rs 3000** and the deadline is **3 months**.
