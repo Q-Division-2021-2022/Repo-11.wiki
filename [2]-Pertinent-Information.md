@@ -1,9 +1,5 @@
 # Automatic Filling/Sealing Machine
 
-## NEED STATEMENT:
-
-_**Women are gifted an art of multitasking. Women are in need of saving some time for personal care. So by using automatic sealing/filling machine which save a certain amount of time in their daily routine**_
-
 ## ABOUT AUTOMATIC BEAD FILLING MACHINE:
 
 ![](https://s.alicdn.com/@sc04/kf/He08e0ce59ca24d4fba786e52d9887b2cQ.jpg_300x300.jpg)
