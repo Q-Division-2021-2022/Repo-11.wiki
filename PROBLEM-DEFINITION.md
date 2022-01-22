@@ -16,17 +16,18 @@
 |10|How many colors do you want the machine to differentiate between the beads? | The machine should differentiate three colors| C|
 |11|Is the machine for domestic purpose? |Yes it is for domestic purpose| O|
 |12|Should it be portable? | It should be portable | O|
-|13|How should the machine machine outlook be?| It should be aesthetically good looking | O|
-|14|What's the project deadline? | 3 months | C|
+|13|What's the project deadline? | 3 months | C|
+|14|Should the machine should be automatic? | It should be a automatic machine | O|
 
 ### Objective
 1. It should be user friendly
 2. It is for domestic purpose
 3. It should be portable 
 4. It should be aesthetically good looking
+5. It should be automatic
 
 ## PROBLEM DEFINITION VER 1.1
-Design a automatic bead filling machine which is **user friendly and portable**. Which can be used for **domestic purpose** and it should be **aesthetically good looking**.
+Design a automatic bead filling machine which is **user friendly and portable**. Which can be used for **domestic purpose** 
 
 ### CONSTRAINTS
 1. The container should hold at least hold 20-30 beads
