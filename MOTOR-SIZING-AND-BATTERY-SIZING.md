@@ -33,9 +33,15 @@ I=600*4*1
 
 Power supply calculation
 FOS=1.5
+
 After multiplying FOS we get
+
 12~0.6*1.5=0.9A
+
 5V~1.5*1.5=2.25A
-We require it for 4hrs capacitor which we require will be 
+
+We require it for 4hrs capacitor which we require will be
+ 
 12V~7.8AH
+
 5V~7.15AH
