@@ -5,18 +5,19 @@
 |3|Servo Motor(SG90)|2|5V|1400mA|
 |4|RGB Sensor|1|5.5V|3mA|
 
-# Total mass calculation 
+## MOTOR SIZING
+### Total mass calculation 
 Foam density=1g/cubic cm
-Acryclic Sheet Density=1.859/cubic cm
+Acrylic Sheet Density=1.859/cubic cm
 Volume of container=3500cubic cm
 
 Mass=3500*1.185*1=4147.5
 Total mass=4.14kg
 
-#Force calculation
+### Force calculation
 F=mg=4.14*9.8=40.572N
 
-# Torque calculation
+### Torque calculation
 Torque=F*D
       =40.57*0.009m
       =0.1825Nm
