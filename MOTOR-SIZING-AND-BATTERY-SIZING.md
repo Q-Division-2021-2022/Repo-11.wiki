@@ -8,31 +8,46 @@
 ## MOTOR SIZING
 ### Total mass calculation 
 Foam density=1g/cubic cm
+
 Acrylic Sheet Density=1.859/cubic cm
+
 Volume of container=3500cubic cm
 
 Mass=3500*1.185*1=4147.5
+
 Total mass=4.14kg
 
 ### Force calculation
+
 F=mg=4.14*9.8=40.572N
 
 ### Torque calculation
 Torque=F*D
+
       =40.57*0.009m
+
       =0.1825Nm
+
 T=0.1825*100*0.098
+
  =1.788kgcm
 
 ## Battery sizing 
+
 Maximum current drawn by DC motor =1400mA
+
 No of DC Motor=1
+
 NO of Hours=4h
+
 I=600*4*1
+
  =2400mAH
+
  =2.4Ahr
 
-Power supply calculation
+### Power supply calculation
+
 FOS=1.5
 
 After multiplying FOS we get
